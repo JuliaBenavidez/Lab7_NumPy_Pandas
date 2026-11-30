@@ -1,0 +1,17 @@
+SECOM STATISTICAL ROBUSTNESS AND SENSITIVITY REPORT
+Student: Benavidez
+Student ID: TUPM-26-1835
+Random Seed: 261835
+Verification Value: 230
+Selected Features: Feature_144, Feature_307, Feature_269, Feature_206, Feature_452
+Bootstrap Repetitions: 250
+Largest Change in Mean Difference: Feature_269 (0.000376)
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+Reproducibility Verified: True
+
+Summary Notes:
+- Difference is computed as Fail group mean minus Pass group mean.
+- Stratified bootstrap resamples with replacement separately within Pass and Fail groups.
+- Confidence intervals overlapping zero indicate uncertainty in the direction of group differences.
+- Sensitivity across available-case and median-imputed data highlights preprocessing dependence.
